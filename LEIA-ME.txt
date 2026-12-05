@@ -1,0 +1,8 @@
+ORBITY - como publicar
+
+NETLIFY (mais facil): app.netlify.com/drop e arraste esta pasta (orbity-app).
+VERCEL: suba os arquivos na RAIZ de um repositorio no GitHub; em vercel.com
+Add New > Project > Import > Framework "Other" > Deploy.
+
+NO CELULAR: abra o link no Brave/Chrome > menu (3 pontos) > Instalar aplicativo.
+Use sempre o mesmo link. Faca backup em Perfil > Backup de vez em quando.
